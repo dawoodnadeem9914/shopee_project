@@ -1,0 +1,9 @@
+,Before cleaning
+Total rows,20312.0
+Exact duplicate rows,0.0
+Repeated listings (same id),3698.0
+Price is zero,12.0
+"Price above RM10,000",60.0
+Highest price (RM),999999999.0
+No ratings yet,917.0
+total_sold same as total_rating,20301.0

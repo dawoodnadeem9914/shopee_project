@@ -1,0 +1,5 @@
+Model,R2,MAE (log scale),Popular listings found (%)
+Baseline (always the median),-0.0,1.811,
+Ridge regression,0.786,0.751,74.964
+Gradient boosting,0.826,0.698,75.832
+"Gradient boosting, no rating count",0.348,1.431,46.744

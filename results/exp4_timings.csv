@@ -1,0 +1,5 @@
+Copies,Rows,File size (MB),Pandas (s),PySpark (s),Faster tool
+1,15722,1.149,0.019,0.372,Pandas
+20,314440,22.983,0.277,0.418,Pandas
+100,1572200,114.914,1.06,0.614,PySpark
+300,4716600,344.743,3.021,1.188,PySpark

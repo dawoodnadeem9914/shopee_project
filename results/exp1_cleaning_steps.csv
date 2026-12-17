@@ -1,0 +1,5 @@
+Step,Rows left,Rows removed
+Original data,20312,0
+Keep newest record per listing,16614,3698
+"Keep prices above RM0 and up to RM10,000",16557,57
+Keep rows with a favourites count,15722,835

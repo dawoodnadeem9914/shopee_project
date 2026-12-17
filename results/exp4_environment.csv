@@ -1,0 +1,11 @@
+,Value
+Operating system,Windows-11-10.0.26300-SP0
+Processor,"AMD64 Family 25 Model 117 Stepping 2, AuthenticAMD"
+Logical CPU cores,16
+Python,3.14.0
+Pandas,3.1.2
+Spark,4.3.0
+Java,21.0.13.1
+Spark mode,"local[*] (one computer, not a cluster)"
+Spark driver memory,4 GB
+Spark start-up time (s),7.52
