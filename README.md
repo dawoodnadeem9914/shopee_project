@@ -34,7 +34,7 @@ Experiments for the CCS4406 Big Data Analytics assignment, Universiti Putra Mala
 
 This is a proposal for the assignment, not Shopee's real system.
 
-![Proposed Big Data architecture](diagrams/Figure_6_Architecture.png)
+![Proposed Big Data architecture](https://raw.githubusercontent.com/dawoodnadeem9914/shopee_project/35a86b125adc2d29494512b60cbad779e3692b71/diagrams/Figure_6_Architecture.png)
 
 ## Report diagrams
 
@@ -43,7 +43,7 @@ This is a proposal for the assignment, not Shopee's real system.
 | Figure 1. Data created by buyers, sellers and delivery partners | [Figure_1_Shopee_data_flow.png](diagrams/Figure_1_Shopee_data_flow.png) |
 | Figure 2. Data created at each step of a phone order | [Figure_2_Customer_journey.png](diagrams/Figure_2_Customer_journey.png) |
 | Figure 5. How the Five Vs affect Shopee Malaysia | [Figure_5_Five_Vs_Shopee.png](diagrams/Figure_5_Five_Vs_Shopee.png) |
-| Figure 6. Proposed Big Data architecture | [Figure_6_Architecture.png](diagrams/Figure_6_Architecture.png) |
+| Figure 6. Proposed Big Data architecture | [Figure_6_Architecture.png](https://raw.githubusercontent.com/dawoodnadeem9914/shopee_project/35a86b125adc2d29494512b60cbad779e3692b71/diagrams/Figure_6_Architecture.png) |
 | Figure 7. How data leads to business decisions | [Figure_7_Decision_chain.png](diagrams/Figure_7_Decision_chain.png) |
 | Figure 8. Data cleaning workflow | [Figure_8_Data_cleaning.png](diagrams/Figure_8_Data_cleaning.png) |
 | Figure 9. Model training and evaluation workflow | [Figure_9_Model_workflow.png](diagrams/Figure_9_Model_workflow.png) |
