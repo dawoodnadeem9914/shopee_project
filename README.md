@@ -34,9 +34,22 @@ Experiments for the CCS4406 Big Data Analytics assignment, Universiti Putra Mala
 
 This is a proposal for the assignment, not Shopee's real system.
 
-![Proposed Big Data architecture](diagrams/fig4_architecture.png)
+![Proposed Big Data architecture](diagrams/Figure_6_Architecture.png)
 
-More diagrams: [data cleaning](diagrams/fig5_data_cleaning.png), [model workflow](diagrams/fig6_model_workflow.png), [security and privacy](diagrams/fig8_security_privacy.png)
+## Report diagrams
+
+| Report figure | File |
+|---|---|
+| Figure 1. Data created by buyers, sellers and delivery partners | [Figure_1_Shopee_data_flow.png](diagrams/Figure_1_Shopee_data_flow.png) |
+| Figure 2. Data created at each step of a phone order | [Figure_2_Customer_journey.png](diagrams/Figure_2_Customer_journey.png) |
+| Figure 5. How the Five Vs affect Shopee Malaysia | [Figure_5_Five_Vs_Shopee.png](diagrams/Figure_5_Five_Vs_Shopee.png) |
+| Figure 6. Proposed Big Data architecture | [Figure_6_Architecture.png](diagrams/Figure_6_Architecture.png) |
+| Figure 7. How data leads to business decisions | [Figure_7_Decision_chain.png](diagrams/Figure_7_Decision_chain.png) |
+| Figure 8. Data cleaning workflow | [fig5_data_cleaning.png](diagrams/fig5_data_cleaning.png) |
+| Figure 9. Model training and evaluation workflow | [fig6_model_workflow.png](diagrams/fig6_model_workflow.png) |
+| Figure 11. Data security and privacy framework | [Figure_11_Security_privacy.png](diagrams/Figure_11_Security_privacy.png) |
+
+Figures 3, 4 and 10 are charts in the `results` folder. The files `fig4_architecture.png` and `fig8_security_privacy.png` are earlier versions of Figures 6 and 11.
 
 ## Folders
 
